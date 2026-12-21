@@ -626,3 +626,356 @@ a.icon-link.has-username *,
 /* KORSH MAGAZINE */
 .magazine-category-wrap,.magazine-detail-wrap{max-width:1180px;margin:0 auto;padding:48px 24px 90px}.magazine-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:42px 28px;margin-top:34px}.magazine-card{display:block;color:inherit;text-decoration:none}.magazine-card-cover{aspect-ratio:3/4;background:#e9e7e0;overflow:hidden}.magazine-card-cover img,.magazine-detail-cover img{width:100%;height:100%;object-fit:cover;display:block}.magazine-card-copy{padding-top:15px}.magazine-card-copy h2{font-size:19px;line-height:1.25;margin:0 0 7px;font-weight:600}.magazine-card-copy p{font-size:13px;line-height:1.5;margin:0 0 12px}.magazine-card-copy span{font-size:10px;letter-spacing:.12em}.magazine-detail-wrap{max-width:1080px}.magazine-back{display:inline-block;font-size:10px;letter-spacing:.12em;margin-bottom:28px;color:inherit;text-decoration:none}.magazine-detail{display:grid;grid-template-columns:minmax(260px,42%) 1fr;gap:7%;align-items:center}.magazine-detail-cover{aspect-ratio:3/4;background:#e9e7e0;max-width:440px;width:100%}.magazine-detail-info h1{font-size:clamp(30px,5vw,54px);line-height:1.05;margin:12px 0}.magazine-detail-info h2{font-size:17px;font-weight:500}.magazine-detail-info>p{line-height:1.7}.magazine-expiry-note{font-size:12px;color:#756f64}.magazine-detail-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.magazine-detail-actions button:disabled{opacity:.35;cursor:not-allowed}.saved-magazine-card>a{color:inherit;text-decoration:none}.saved-remove{margin-top:10px;border:0;background:transparent;text-decoration:underline;font:inherit;font-size:12px;cursor:pointer}.magazine-reader-body{background:#151515;color:#fff;margin:0;overflow:hidden}.reader-toolbar{height:58px;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#101010;font:12px Montserrat,Arial,sans-serif}.reader-toolbar>a{color:#fff;text-decoration:none}.reader-toolbar>div{display:flex;align-items:center;gap:10px}.reader-toolbar button,.reader-footer button{background:#333;color:#fff;border:0;padding:8px 10px;border-radius:2px}.reader-stage{height:calc(100dvh - 112px);display:flex;align-items:center;justify-content:center;overflow:auto;padding:12px;box-sizing:border-box}.reader-book{width:min(96vw,1200px);height:min(78dvh,820px);margin:auto;transform:scale(var(--reader-scale,1));transform-origin:center center;transition:transform .15s}.reader-page{background:white;display:flex;align-items:center;justify-content:center;overflow:hidden}.reader-page-canvas{width:100%;height:100%;object-fit:contain;display:block}.reader-footer{height:54px;display:flex;justify-content:center;align-items:center;gap:28px;background:#101010;font-size:12px}.reader-loading,.reader-error{color:#fff;text-align:center;padding:30px}.reader-error{min-height:100dvh;display:grid;place-content:center}.reader-error a{color:#fff}.reader-zoomed{touch-action:pan-x pan-y}.reader-toolbar strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:30vw}.magazine-card:hover .magazine-card-cover img{transform:scale(1.015);transition:transform .3s ease}
 @media(max-width:700px){.magazine-category-wrap,.magazine-detail-wrap{padding:30px 16px 60px}.magazine-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 14px}.magazine-card-copy h2{font-size:15px}.magazine-detail{grid-template-columns:1fr;gap:24px}.magazine-detail-cover{max-width:300px;margin:auto}.magazine-detail-info{text-align:center}.magazine-detail-actions{justify-content:center}.reader-toolbar{padding:0 9px;height:54px}.reader-toolbar strong{max-width:22vw;font-size:10px}.reader-toolbar>div{gap:5px}.reader-toolbar button{padding:7px 6px;font-size:10px}.reader-stage{height:calc(100dvh - 104px);padding:4px}.reader-book{width:100vw;height:72dvh}.reader-footer{height:50px;gap:14px}.reader-footer button{font-size:11px}}
+
+/* =====================================
+   KORSH EDITORIAL HOMEPAGE
+===================================== */
+
+.editorial-brandbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.editorial-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+
+.editorial-nav a,
+.editorial-subscribe {
+  color: #211d1b;
+  font-family: Montserrat, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  text-decoration: none;
+}
+
+.editorial-nav a:hover,
+.editorial-subscribe:hover {
+  color: #8b3038;
+}
+
+.editorial-home {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+}
+
+.editorial-section-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 1px solid #211d1b;
+  margin-bottom: 24px;
+  padding-bottom: 10px;
+}
+
+.editorial-section-heading h2 {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: 500;
+  letter-spacing: -1px;
+}
+
+.editorial-section-heading span {
+  font-family: Montserrat, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.editorial-captions,
+.editorial-best-issues,
+.editorial-latest-section {
+  padding: 55px 0;
+}
+
+.editorial-caption-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.editorial-caption-card,
+.editorial-issue-card,
+.editorial-latest-card {
+  min-width: 0;
+}
+
+.editorial-caption-image,
+.editorial-issue-image,
+.editorial-latest-image {
+  display: block;
+  overflow: hidden;
+  background: #e8e4dc;
+}
+
+.editorial-caption-image {
+  aspect-ratio: 4 / 5;
+}
+
+.editorial-caption-image img,
+.editorial-issue-image img,
+.editorial-latest-image img,
+.editorial-featured-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.editorial-image-empty {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  background: #e8e4dc;
+}
+
+.editorial-caption-copy,
+.editorial-issue-copy,
+.editorial-latest-copy {
+  padding-top: 13px;
+}
+
+.editorial-category {
+  display: block;
+  margin-bottom: 9px;
+  font-family: Montserrat, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+.editorial-caption-copy h3,
+.editorial-issue-copy h3,
+.editorial-latest-copy h3 {
+  margin: 0 0 8px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.editorial-caption-copy p,
+.editorial-issue-copy p,
+.editorial-latest-copy p {
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.editorial-caption-copy small,
+.editorial-latest-copy small,
+.editorial-featured-copy small {
+  display: block;
+  margin-top: 12px;
+  font-family: Montserrat, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.editorial-issue-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+}
+
+.editorial-issue-image {
+  aspect-ratio: 4 / 5;
+}
+
+.editorial-issue-copy span {
+  font-family: Montserrat, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+}
+
+.editorial-text-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #4b050a;
+  font-family: Montserrat, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  text-decoration: none;
+}
+
+.editorial-featured {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 55px;
+  margin: 45px 0 65px;
+  padding: 35px 0;
+  border-top: 1px solid #211d1b;
+  border-bottom: 1px solid #211d1b;
+}
+
+.editorial-featured-image {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #e8e4dc;
+}
+
+.editorial-featured-copy h2 {
+  margin: 12px 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(38px, 5vw, 65px);
+  font-weight: 500;
+  line-height: 0.98;
+}
+
+.editorial-featured-copy h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.editorial-featured-copy p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.editorial-latest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.editorial-latest-image {
+  aspect-ratio: 4 / 5;
+}
+
+.editorial-shopping {
+  margin: 45px 0;
+  padding: 45px 20px;
+  text-align: center;
+  background: #4b050a;
+  color: #f8f7f2;
+}
+
+.editorial-shopping span {
+  font-family: Montserrat, sans-serif;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.editorial-shopping h2 {
+  margin: 12px 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 43px;
+  font-weight: 500;
+}
+
+.editorial-shopping p {
+  font-size: 12px;
+}
+
+.editorial-empty {
+  padding: 30px 0;
+  font-family: Montserrat, sans-serif;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+
+.editorial-footer {
+  margin-top: 50px;
+  padding: 40px 5%;
+  background: #211d1b;
+  color: #f8f7f2;
+  text-align: center;
+}
+
+.editorial-footer .logo {
+  color: #f8f7f2;
+}
+
+.editorial-footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+.editorial-footer-links a {
+  color: #f8f7f2;
+  font-family: Montserrat, sans-serif;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  text-decoration: none;
+}
+
+.editorial-footer small {
+  font-family: Montserrat, sans-serif;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.editorial-loading,
+.editorial-error {
+  min-height: 60vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+
+.editorial-loading p,
+.editorial-loading span {
+  font-family: Montserrat, sans-serif;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+
+@media (max-width: 700px) {
+  .editorial-brandbar {
+    flex-wrap: wrap;
+  }
+
+  .editorial-nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 10px;
+    overflow-x: auto;
+  }
+
+  .editorial-nav a {
+    white-space: nowrap;
+    font-size: 8px;
+  }
+
+  .editorial-caption-grid,
+  .editorial-latest-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .editorial-issue-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .editorial-featured {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .editorial-featured-copy h2 {
+    font-size: 43px;
+  }
+
+  .editorial-captions,
+  .editorial-best-issues,
+  .editorial-latest-section {
+    padding: 35px 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .editorial-caption-grid,
+  .editorial-latest-grid {
+    grid-template-columns: 1fr;
+  }
+}
