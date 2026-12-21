@@ -1,0 +1,15 @@
+KORSH MAGAZINE — CHECKLIST
+[ ] Upload isi folder ke GitHub repository tersendiri
+[ ] Isi config.js dengan Supabase URL + anon/public key
+[ ] Pastikan tabel public.magazines sudah ada
+[ ] Jalankan MAGAZINE-MIGRATION.sql setelah review schema/RLS
+[ ] Pastikan bucket editorial (public) tersedia
+[ ] Pastikan bucket magazines-private (private) tersedia
+[ ] Aktifkan Google OAuth di Supabase
+[ ] Aktifkan Apple OAuth di Supabase
+[ ] Masukkan Netlify URL ke Supabase Auth Redirect URLs
+[ ] Deploy Edge Function magazine-access dan set secrets server-side
+[ ] Deploy website ke Netlify (publish directory .)
+[ ] Tes login, publish, read, download, saved list di HP
+[ ] Tes aturan satu tahun: reader diblokir, download tetap tersedia
+[ ] Pastikan tidak ada scheduler penghapus PDF
